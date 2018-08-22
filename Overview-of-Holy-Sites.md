@@ -284,334 +284,99 @@ I used the *CK2 Wiki* and then the *CK2 province conversion table*, which comes 
 |               | (c_sasaram;2095 - Varanasi)  |
 
 ### Sikh:
-[table]
-[tr]
-	[th]EU4 province[/th]
-	[th]EU4 Triggered modifier[/th]
-[/tr]
-[tr]
-	[td]2075 # Doaba[/td]
-	[td]The Conquest of Amritsar[/td]
-[/tr]
-[tr]
-	[td]558 # Patna[/td]
-	[td][/td]
-[/tr]
-[tr]
-	[td]1948 # Bidar[/td]
-	[td][/td]
-[/tr]
-[tr]
-	[td]Random at spawn[/td]
-	[td][/td]
-[/tr]
-[tr]
-	[td]Random at spawn[/td]
-	[td][/td]
-[/tr]
-[/table]
+| EU4 province    | EU4 Triggered modifier   |
+| ---             | ---                      |
+| 2075 # Doaba    | The Conquest of Amritsar |
+| 558 # Patna     |
+| 1948 # Bidar    |
+| Random at spawn |
+| Random at spawn |
 
+### Jain:
+| CK2 Holy Site  | CK2 conv. table               | CK2 temple info      | EU4 province       |
+| ---            | ---                           | ---                  | ---                |
+| Bhumilka       | None                          | b_girnar             | 515 # Girnar       |
+| Saras. Mandala | c_saras._mandala;521 - Rajkot | b_vadnagar           | 2053 # Patan       |
+|                | c_saras._mandala;2053 - Patan |
+| Godwad         | c_godwad;2067 - Gorwar        | b_bhillamala         | 2067 # Gorwar      |
+| Srirangapatna  | c_srirangapatna;533 - Mysore  | b_shravanabelagola   | 533 # Mysore       |
+| Rajrappa       | c_rajrappa;2096 - Damin       | b_rajrappa           | 2096 # Damin       |
 
-**Jain:**
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Bhumilka[/td]
-	[td]None[/td]
-	[td]b_girnar[/td]
-	[td]515 # Girnar[/td]
-[/tr]
-[tr]
-	[td]Saras. Mandala[/td]
-	[td]c_saras._mandala;521 - Rajkot
-c_saras._mandala;2053 - Patan[/td]
-	[td]b_vadnagar[/td]
-	[td]2053 # Patan[/td]
-[/tr]
-[tr]
-	[td]Godwad[/td]
-	[td]c_godwad;2067 - Gorwar[/td]
-	[td]b_bhillamala[/td]
-	[td]2067 # Gorwar[/td]
-[/tr]
-[tr]
-	[td]Srirangapatna[/td]
-	[td]c_srirangapatna;533 - Mysore[/td]
-	[td]b_shravanabelagola[/td]
-	[td]533 # Mysore[/td]
-[/tr]
-[tr]
-	[td]Rajrappa[/td]
-	[td]c_rajrappa;2096 - Damin[/td]
-	[td]b_rajrappa[/td]
-	[td]2096 # Damin[/td]
-[/tr]
-[/table]
+### Zunist:
+| CK2 Holy Site  | CK2 conv. table               | CK2 temple info      | EU4 province       |
+| ---            | ---                           | ---                  | ---                |
+| Nishapur       | c_nishapur;4326 - Nishapur    | b_jajarm             | 2236 # Bojnord     |
+|                | c_nishapur;2221 - Mashhad     |
+| Bost           | c_bost;2229 - Bust            | b_sangin             | 447 # Kandahar     |
+|                | c_bost;447 - Kandahar         |
+| Cairo          | c_cairo;361 - Cairo           | b_heliopolis         | 361 # Cairo        |
+| Kabulistan     | c_kabul;451 - Kabul           | b_nagarahara         | 451 # Kabulistan   |
+|                | c_kabul;2226 - Jalalabad      |
+| Multan         | c_multan;506 - Multan         | b_mulasthana         | 506 # Multan       |
 
+### Confucian:
+| EU4 province   |
+| ---            |
+| 667 # Canton   |
+| 679 # Chengdu  |
+| 691 # Jinan    |
+| 700 # Xi'an    |
+| 1816 # Beijing |
 
-**Zunist:**
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Nishapur[/td]
-	[td]c_nishapur;4326 - Nishapur
-c_nishapur;2221 - Mashhad[/td]
-	[td]b_jajarm[/td]
-	[td]2236 # Bojnord[/td]
-[/tr]
-[tr]
-	[td]Bost[/td]
-	[td]c_bost;2229 - Bust
-c_bost;447 - Kandahar[/td]
-	[td]b_sangin[/td]
-	[td]447 # Kandahar[/td]
-[/tr]
-[tr]
-	[td]Cairo[/td]
-	[td]c_cairo;361 - Cairo[/td]
-	[td]b_heliopolis[/td]
-	[td]361 # Cairo[/td]
-[/tr]
-[tr]
-	[td]Kabulistan[/td]
-	[td]c_kabul;451 - Kabul
-c_kabul;2226 - Jalalabad[/td]
-	[td]b_nagarahara[/td]
-	[td]451 # Kabulistan[/td]
-[/tr]
-[tr]
-	[td]Multan[/td]
-	[td]c_multan;506 - Multan[/td]
-	[td]b_mulasthana[/td]
-	[td]506 # Multan[/td]
-[/tr]
-[/table]
+### Shinto:
+| EU4 province   |
+| ---            |
+| 1018 # Izumo   |
+| 1020 # Kyoto   |
+| 1025 # Dewa    |
+| 4359 # Ise     |
+| 1029 # Kai     |
 
+### Protestant:
+| EU4 province    |
+| ---             |
+| 118 # Roma      |
+| 379 # Jerusalem |
+| Center of Reformation |
+| Center of Reformation |
+| Center of Reformation |
 
-**Confucian:**
-[table]
-[tr]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]667 # Canton[/td]
-[/tr]
-[tr]
-	[td]679 # Chengdu[/td]
-[/tr]
-[tr]
-	[td]691 # Jinan[/td]
-[/tr]
-[tr]
-	[td]700 # Xi'an[/td]
-[/tr]
-[tr]
-	[td]1816 # Beijing[/td]
-[/tr]
-[/table]
+### Reformed:
+| EU4 province    |
+| ---             |
+| 118 # Roma      |
+| 379 # Jerusalem |
+| Center of Reformation |
+| Center of Reformation |
+| Center of Reformation |
 
+### Bön: (no decision yet)
+| CK2 Holy Site  | CK2 conv. table               | CK2 temple info      | EU4 province       |
+| ---            | ---                           | ---                  | ---                |
+| Balkh          | c_balkh;450 - Balkh           | b_takhtisangin       | 450 # Balkh        |
+| Gilgit         | c_gilgit;508 - Kashmir        | b_chitral            | 508 # Kashmir      |
+| Lhasa          | c_lhasa;677 - Lhasa           | b_jokhang            | 677 # Lhasa        |
+| Purang         | c_purang;676 - Shigatse       | b_simbiling          | 676 # Shigatse     |
+| Yutian         | c_khotan;710 - Hotan          | b_jiandu             | 710 # Hotan        |
 
-**Shinto:**
-[table]
-[tr]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]1018 # Izumo[/td]
-[/tr]
-[tr]
-	[td]1020 # Kyoto[/td]
-[/tr]
-[tr]
-	[td]1025 # Dewa[/td]
-[/tr]
-[tr]
-	[td]4359 # Ise[/td]
-[/tr]
-[tr]
-	[td]1029 # Kai[/td]
-[/tr]
-[/table]
+### Yazidi: (no decision yet)
+| CK2 Holy Site | CK2 conv. table            | CK2 temple info | EU4 province    |
+| ---           | ---                        | ---             | ---             |
+| Nishapur      | c_nishapur;4326 - Nishapur | b_jajarm        | 2236 # Bojnord  |
+|               | c_nishapur;2221 - Mashhad  |
+| Fars          | c_fars;430 - Dashtistan    | b_kakhesasan    | 4332 # Siraf    |
+|               | c_fars;4332 - Siraf        |
+| Mosul         | c_mosul;411 - Mosul        | b_karamlish     | 411 # Mosul     |
+| Mecca         | c_mecca;385 - Mecca        | b_mecca         | 385 # Mecca     |
+| Jerusalem     | c_jerusalem;379 - Judea    | b_jerusalem     | 379 # Jerusalem |
 
-
-**Protestant:**
-[table]
-[tr]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]118 # Roma[/td]
-[/tr]
-[tr]
-	[td]379 # Jerusalem[/td]
-[/tr]
-[tr]
-	[td]Center of Reformation[/td]
-[/tr]
-[tr]
-	[td]Center of Reformation[/td]
-[/tr]
-[tr]
-	[td]Center of Reformation[/td]
-[/tr]
-[/table]
-
-
-**Reformed:**
-[table]
-[tr]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]118 # Roma[/td]
-[/tr]
-[tr]
-	[td]379 # Jerusalem[/td]
-[/tr]
-[tr]
-	[td]Center of Reformation[/td]
-[/tr]
-[tr]
-	[td]Center of Reformation[/td]
-[/tr]
-[tr]
-	[td]Center of Reformation[/td]
-[/tr]
-[/table]
-
-
-**Bön:** (no decision yet)
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Balkh[/td]
-	[td]c_balkh;450 - Balkh[/td]
-	[td]b_takhtisangin[/td]
-	[td]450 # Balkh[/td]
-[/tr]
-[tr]
-	[td]Gilgit[/td]
-	[td]c_gilgit;508 - Kashmir[/td]
-	[td]b_chitral[/td]
-	[td]508 # Kashmir[/td]
-[/tr]
-[tr]
-	[td]Lhasa[/td]
-	[td]c_lhasa;677 - Lhasa[/td]
-	[td]b_jokhang[/td]
-	[td]677 # Lhasa[/td]
-[/tr]
-[tr]
-	[td]Purang[/td]
-	[td]c_purang;676 - Shigatse[/td]
-	[td]b_simbiling[/td]
-	[td]676 # Shigatse[/td]
-[/tr]
-[tr]
-	[td]Yutian[/td]
-	[td]c_khotan;710 - Hotan[/td]
-	[td]b_jiandu[/td]
-	[td]710 # Hotan[/td]
-[/tr]
-[/table]
-
-
-**Yazidi:** (no decision yet)
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Nishapur[/td]
-	[td]c_nishapur;4326 - Nishapur
-c_nishapur;2221 - Mashhad[/td]
-	[td]b_jajarm[/td]
-	[td]2236 # Bojnord[/td]
-[/tr]
-[tr]
-	[td]Fars[/td]
-	[td]c_fars;430 - Dashtistan
-c_fars;4332 - Siraf[/td]
-	[td]b_kakhesasan[/td]
-	[td]4332 # Siraf[/td]
-[/tr]
-[tr]
-	[td]Mosul[/td]
-	[td]c_mosul;411 - Mosul[/td]
-	[td]b_karamlish[/td]
-	[td]411 # Mosul[/td]
-[/tr]
-[tr]
-	[td]Mecca[/td]
-	[td]c_mecca;385 - Mecca[/td]
-	[td]b_mecca[/td]
-	[td]385 # Mecca[/td]
-[/tr]
-[tr]
-	[td]Jerusalem[/td]
-	[td]c_jerusalem;379 - Judea[/td]
-	[td]b_jerusalem[/td]
-	[td]379 # Jerusalem[/td]
-[/tr]
-[/table]
-
-
-**Manichean:** (no decision yet)
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Khozistan[/td]
-	[td]c_khozistan;412 - Khuzestan[/td]
-	[td]b_hoveizeh[/td]
-	[td]412 # Khuzestan[/td]
-[/tr]
-[tr]
-	[td]Samarkand[/td]
-	[td]c_samarkand;453 - Qarshi
-c_samarkand;454 - Samarkand[/td]
-	[td]b_khokand[/td]
-	[td]454 # Samarkand[/td]
-[/tr]
-[tr]
-	[td]Baghdad[/td]
-	[td]c_baghdad;410 - Baghdad
-c_baghdad;4291 - Qazaniya[/td]
-	[td]b_bagdad[/td]
-	[td]410 # Baghdad[/td]
-[/tr]
-[tr]
-	[td]Udabhanda[/td]
-	[td]c_udabhanda;2077 - Margalla[/td]
-	[td]b_oddiyana[/td]
-	[td]2077 # Margalla[/td]
-[/tr]
-[tr]
-	[td]Jerusalem[/td]
-	[td]c_jerusalem;379 - Judea[/td]
-	[td]b_jerusalem[/td]
-	[td]379 # Jerusalem[/td]
-[/tr]
-[/table]
+### Manichean: (no decision yet)
+| CK2 Holy Site | CK2 conv. table             | CK2 temple info | EU4 province    |
+| ---           | ---                         | ---             | ---             |
+| Khozistan     | c_khozistan;412 - Khuzestan | b_hoveizeh      | 412 # Khuzestan |
+| Samarkand     | c_samarkand;453 - Qarshi    | b_khokand       | 454 # Samarkand |
+|               | c_samarkand;454 - Samarkand |
+| Baghdad       | c_baghdad;410 - Baghdad     | b_bagdad        | 410 # Baghdad   |
+|               | c_baghdad;4291 - Qazaniya   |
+| Udabhanda     | c_udabhanda;2077 - Margalla | b_oddiyana      | 2077 # Margalla |
+| Jerusalem     | c_jerusalem;379 - Judea     | b_jerusalem     | 379 # Jerusalem |
