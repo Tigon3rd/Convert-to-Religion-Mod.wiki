@@ -16,979 +16,274 @@ I used the *CK2 Wiki* and then the *CK2 province conversion table*, which comes 
 |               | c_alexandria;2325 - Tarrana     |
 
 ### Zoroastrian:
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Jabal Qufs[/td]
-	[td]c_sistan;4327 - Jask[/td]
-	[td]b_nok_kundi[/td]
-	[td]4327 # Jask[/td]
-[/tr]
-[tr]
-	[td]Dashtestan[/td]
-	[td]c_fars;430 - Dashtistan
-c_fars;4332 - Siraf[/td]
-	[td]b_kakhesasan[/td]
-	[td]4332 # Siraf[/td]
-[/tr]
-[tr]
-	[td]Kurdistan[/td]
-	[td]c_kurdistan;2206 - Urmia
-c_kurdistan;2207 - Maragheh[/td]
-	[td]b_bebadi[/td]
-	[td]2206 # Urmia[/td]
-[/tr]
-[tr]
-	[td]Nishapur[/td]
-	[td]c_nishapur;4326 - Nishapur
-c_nishapur;2221 - Mashhad[/td]
-	[td]b_jajarm[/td]
-	[td]2236 # Bojnord[/td]
-[/tr]
-[tr]
-	[td]Balkh[/td]
-	[td]c_balkh;450 - Balkh[/td]
-	[td]b_takhtisangin[/td]
-	[td]450 # Balkh[/td]
-[/tr]
-[/table]
+| CK2 Holy Site | CK2 conv. table                 | CK2 temple info | EU4 province       |
+| ---           | ---                             | ---             | ---                |
+| Jabal Qufs    | c_sistan;4327 - Jask            | b_nok_kundi     | 4327 # Jask        |
+| Dashtestan    | c_fars;430 - Dashtistan         | b_kakhesasan    | 4332 # Siraf       |
+|               | c_fars;4332 - Siraf             |
+| Kurdistan     | c_kurdistan;2206 - Urmia        | b_bebadi        | 2206 # Urmia       |
+|               | c_kurdistan;2207 - Maragheh     |
+| Nishapur      | c_nishapur;4326 - Nishapur      | b_jajarm        | 2236 # Bojnord     |
+|               | c_nishapur;2221 - Mashhad       |
+| Balkh         | c_balkh;450 - Balkh             | b_takhtisangin  | 450 # Balkh        |
+
+### Mayan:
+| EU4 province      | EU4 Triggered modifier          | Google Sacred sites |
+| ---               | ---                             | ---                 |
+| 846 # Yucatan     | The Conquest of Chichen Itza    | Chichén Itzá        |
+| 842 # Peten       |                                 | Tikal               |
+| 843 # Belize      |                                 | Caracol             |
+| 2632 # Xicallanco |                                 | Palenque            |
+| 2633 # Mani       |                                 | Uxmal               |
+
+### Nahuatl:
+| EU4 province       | EU4 Triggered modifier          | Google Sacred sites      |
+| ---                | ---                             | ---                      |
+| 2644 # Cholula     | Conquest of Cholula             | Great Pyramid of Cholula |
+| 852 # Mexico       |                                 | Tenochtitlan             |
+| 854 # Sayultecas   |                                 | Huachimontones           |
+| 2626 # Tulucan     |                                 | Calixtlahuaca            |
+| 2647 # Cuetlaxtlan |                                 | Coatepec - The Sacred Mountain of the Aztecs |
+
+### Inti:
+| EU4 province      | EU4 Triggered modifier  | Google Sacred sites          |
+| ---               | ---                     | ---                          |
+| 809 # Lima        | Conquest of Pachacamac  | Sacred Site of Pachacamac    |
+| 804 # Puno        |                         | Isla del Sol - Lake Titicaca |
+| 806 # Nazca       |                         | Nazca Lines                  |
+| 808 # Cuzco       |                         | Coricancha / Machu Picchu    |
+| 812 # Chanchan    |                         | Chan Chan                    |
+
+### Romuva:
+| CK2 Holy Site | CK2 conv. table                 | CK2 temple info | EU4 province               |
+| ---           | ---                             | ---             | ---                        |
+| Rügen         | c_rugen;47 - Vorpommern         | b_arkona        | 47 # Stralsund             |
+| Chelmno       | c_chelminskie;1859 - Torun      | b_kulm          | 1859 # Chelmno             |
+| Podlasie      | c_podlasie;269 - Podlasia       | b_sejny         | 269 # Podlasia             |
+| Zemigalians   | c_zemigalians;38 - Riga         | b_riga          | 38 # Riga                  |
+|               | c_zemigalians;1935 - Semigallia |
+| Bryansk       | c_bryansk;4116 - Odayev         | b_pochep        | 4244 # Trubchevsk (Pochep) |
+|               | c_bryansk;297 - Bryansk         |
+
+### Slavic:
+| CK2 Holy Site | CK2 conv. table                    | CK2 temple info | EU4 province       |
+| ---           | ---                                | ---             | ---                |
+| Novgorod      | c_novgorod;310 - Novgorod          | b_tikhvin       | 2749 # Tikhvin     |
+|               | c_novgorod;4260 - Vyshny Volochyok |
+| Kiev          | c_kiev;280 - Kiev                  | b_yuriev        | 280 # Kiev         |
+| Plock         | c_plock;256 - Plock                | b_pruszkow      | 256 # Plock        |
+|               | c_plock;1938 - Wizna               |
+| Birlad        | c_birlad;268 - Bessarabia          | b_husi          | 268 # Moldavia     |
+| Rügen         | c_rugen;47 - Vorpommern            | b_arkona        | 47 # Stralsund     |
+
+### Suomenusko:
+| CK2 Holy Site | CK2 conv. table                    | CK2 temple info | EU4 province   |
+| ---           | ---                                | ---             | ---            |
+| Perm          | c_perm;305 - Perm                  | b_perm          | 305 # Perm     |
+|               | c_perm;1962 - Kudymkar             |
+|               | c_perm;1972 - Udmurtia             |
+|               | c_perm;4266 - Izhkar               |
+| Ryazan        | c_ryazan;301 - Ryazan              | b_solotcha      | 301 # Ryazan   |
+| Novgorod      | c_novgorod;310 - Novgorod          | b_tikhvin       | 2749 # Tikhvin |
+|               | c_novgorod;4260 - Vyshny Volochyok |
+| Saaremaa      | c_osel;35 - Ösel                   | b_hiiumaa       | 35 # Ösel      |
+| Käkisalmi     | c_kexholm;30 - Viborg              | b_raivola       | 30 # Viborg    |
+|               | c_kexholm;32 - Kexholm             |
+|               | c_kexholm;4124 - Karelia           |
+
+### Norse:
+| CK2 Holy Site | CK2 conv. table                 | CK2 temple info | EU4 province     |
+| ---           | ---                             | ---             | ---              |
+| Zeeland       | c_zeeland;96 - Zeeland          | b_tholen        | 96 # Zeeland     |
+|               | c_zeeland;4383 - Haag           |
+| Braunschweig  | c_braunschweig;57 - Hannover    | b_paderborn     | 2972 # Paderborn |
+|               | c_braunschweig;2971 - Hoya      |
+|               | c_braunschweig;2972 - Paderborn |
+| Uppland       | c_uppland;1 - Uppland           | b_uppsala       | 1 # Uppland      |
+| Sjaelland     | c_sjaelland;12 - Sjaelland      | b_lejre         | 12 # Sjaelland   |
+|               | c_sjaelland;1983 - Lolland      |
+| Naumadal      | c_naumadal;20 - Trondelag       | b_maere         | 20 # Trondelag   |
+
+### Tengri:
+| CK2 Holy Site | CK2 conv. table                | CK2 temple info | EU4 province          |
+| ---           | ---                            | ---             | ---                   |
+| Itil          | c_itil;464 - Astrakhan         | b_saqsin        | 464 # Astrakhan       |
+| Tobol         | c_tobol;1076 - Kurgan          | b_isilkul       | 1076 # Kurgan         |
+|               | c_tobol;2441 - Iglino          |
+| Crimea        | c_crimea;284 - Crimea          | b_aqmescit      | 284 # Crimea          |
+| Syr Darya     | c_syr_darya;2352 - Alty-Kuduk  | b_syganak       | 1970 # Syghnak        |
+|               | c_syr_darya;2358 - Altyn       |
+| Otuken        | c_otuken;716 - Tannu Uriankhai | None            | 716 # Tannu Uriankhai |
+
+### Fetishist:
+| CK2 Holy Site | CK2 conv. table                | CK2 temple info | EU4 province             |
+| ---           | ---                            | ---             | ---                      |
+| Timbuktu      | c_timbuktu;1132 - Timbuktu     | b_salam         | 1132 # Timbuktu          |
+| Mali          | c_mali;1124 - Wasuju           | b_bamako        | 2249 # Sibiridugu        |
+|               | c_mali;2249 - Sibiridugu       |
+|               | c_mali;1122 - Bagoe            |
+|               | c_mali;2250 - Bendugu          |
+|               | c_mali;2253 - Gwiriko          |
+| Marrakech     | c_marrakech;344 - Marrakech    | b_sidirahhal    | 344 # Marrakech          |
+|               | c_marrakech;2467 - Meknes      |
+|               | c_marrakech;2468 - Tadla       |
+| Atlas Plateau | c_atlas_mnt;2463 - Kasadir     | b_bordj         | 2463 # Maaskar           |
+|               | c_atlas_mnt;2462 - Ouarsenis   |
+| Medjerda      | c_medjerda;2454 - Kef          | b_siliana       | 2454 # Kairouan (El Kef) |
+
+### Catholic:
+| CK2 Holy Site | CK2 conv. table          | CK2 temple info | EU4 province    |
+| ---           | ---                      | ---             | ---             |
+| Rome          | c_roma;118 - Roma        | b_roma          | 118 # Roma      |
+| Santiago      | c_santiago;206 - Galicia | b_santiago      | 206 # Galicia   |
+| Cologne       | c_koln;85 - Koln         | b_koln          | 85 # Köln       |
+|               | c_koln;84 - Berg         |
+| Jerusalem     | c_jerusalem;379 - Judea  | b_jerusalem     | 379 # Jerusalem |
+| Kent          | c_kent;235 - Kent        | b_canterbury    | 235 # Kent      |
+
+### Orthodox:
+| CK2 Holy Site  | CK2 conv. table                 | CK2 temple info | EU4 province         |
+| ---            | ---                             | ---             | ---                  |
+| Constantinople | c_byzantion;151 - Thrace        | b_hagiasophia   | 151 # Constantinople |
+| Jerusalem      | c_jerusalem;379 - Judea         | b_jerusalem     | 379 # Jerusalem      |
+| Antioch        | c_antiocheia;2313 - Antioch     | b_antiocheia    | 2313 # Antioch       |
+| Ephesos        | c_ephesos;318 - Sugla           | b_lebedos       | 318 # Sugla          |
+| Chalkidike     | c_chalkidike;148 - Thessaloniki | b_mntathos      | 148 # Thessaloniki   |
+
+### Monophysite: (CK2's Miaphysite)
+| CK2 Holy Site  | CK2 conv. table                 | CK2 temple info | EU4 province         |
+| ---            | ---                             | ---             | ---                  |
+| Alexandria     | c_alexandria;358 - Alexandria   | b_alexandria    | 358 # Alexandria     |
+|                | c_alexandria;2325 - Tarrana     |
+| Aksum          | c_aksum;1227 - Tigre            | b_aksum         | 1227 # Tigre (Aksum) |
+| Antioch        | c_antiocheia;2313 - Antioch     | b_antiocheia    | 2313 # Antioch       |
+| Jerusalem      | c_jerusalem;379 - Judea         | b_jerusalem     | 379 # Jerusalem      |
+| Dwin           | c_dwin;4304 - Khoy              | b_etchmiadzin   | 2322 # Wadi Halfa    |
+|                | c_napata;1228 - Dongola         | b_ghazali       |
+|                | c_napata;2322 - Wadi Halfa      |
+
+### Coptic:
+| EU4 province      |
+| ---               |
+| 358 # Alexandria  |
+| 419 # Yerevan     |
+| 1227 # Tigre      |
+| 1234 # Qasr Ibrim |
+| 2313 # Antioch    |
+
+### Nestorian:
+| CK2 Holy Site | CK2 conv. table               | CK2 temple info | EU4 province    |
+| ---           | ---                           | ---             | ---             |
+| Edessa        | c_edessa;2308 - Urfa          | b_bile          | 2308 # Urfa     |
+| Baghdad       | c_baghdad;410 - Baghdad       | b_bagdad        | 410 # Baghdad   |
+|               | c_baghdad;4291 - Qazaniya     |
+| Merv          | c_merv;445 - Merv             | b_tagtabazar    | 428 # Rey       |
+| OR Rayy (old) | c_rayy;428 - Tehran           | b_roudehen      |
+|               | c_rayy;2216;2216 - Semnan     |
+| Jerusalem     | c_jerusalem;379 - Judea       | b_jerusalem     | 379 # Jerusalem |
+| Mahoyadapuram | c_mahoyadapuram;534 - Malabar | b_kaladi        | 535 # Kochin    |
+|               | c_mahoyadapuram;535 - Kochin  |
+
+### Sunni:
+| CK2 Holy Site | CK2 conv. table           | CK2 temple info | EU4 province    |
+| ---           | ---                       | ---             | ---             |
+| Mecca         | c_mecca;385 - Mecca       | b_mecca         | 385 # Mecca     |
+| Medina        | c_medina;384 - Medina     | b_medina        | 384 # Medina    |
+| Jerusalem     | c_jerusalem;379 - Judea   | b_jerusalem     | 379 # Jerusalem |
+| Baghdad       | c_baghdad;410 - Baghdad   | b_bagdad        | 410 # Baghdad   |
+|               | c_baghdad;4291 - Qazaniya |
+| Cordoba       | c_cordoba;225 - Cordoba   | b_cordoba       | 225 # Cordoba   |
+
+### Shia:
+| CK2 Holy Site | CK2 conv. table            | CK2 temple info | EU4 province    |
+| ---           | ---                        | ---             | ---             |
+| Mecca         | c_mecca;385 - Mecca        | b_mecca         | 385 # Mecca     |
+| Medina        | c_medina;384 - Medina      | b_medina        | 384 # Medina    |
+| Jerusalem     | c_jerusalem;379 - Judea    | b_jerusalem     | 379 # Jerusalem |
+| Al Nadjaf     | c_al_nadjaf;2311 - Samawat | b_nadjaf        | 2311 # Samawah  |
+| Damascus      | c_damascus;382 - Damascus  | b_damascus      | 382 # Damascus  |
+
+### Ibadi:
+| CK2 Holy Site  | CK2 conv. table              | CK2 temple info | EU4 province    |
+| ---            | ---                          | ---             | ---             |
+| Mecca          | c_mecca;385 - Mecca          | b_mecca         | 385 # Mecca     |
+| Medina         | c_medina;384 - Medina        | b_medina        | 384 # Medina    |
+| Jerusalem      | c_jerusalem;379 - Judea      | b_jerusalem     | 379 # Jerusalem |
+| Atlas Plateau  | c_atlas_mnt;2463 - Kasadir   | b_bordj         | 2463 # Maaskar  |
+|                | c_atlas_mnt;2462 - Ouarsenis |
+| Suhár          | c_hajar;399 - Suhar          | b_ibri          | 403 # Nizwa     |
+|                | c_hajar;4285 - Baraimi       |
+| OR Hajar (old) | (c_hajar;403 - Nizwa)        | b_nizwa         |
+|                | c_duqm;403 - Nizwa           |
+
+### Jewish:
+| CK2 Holy Site | CK2 conv. table           | CK2 temple info | EU4 province    |
+| ---           | ---                       | ---             | ---             |
+| Jerusalem     | c_jerusalem;379 - Judea   | b_jerusalem     | 379 # Jerusalem |
+| Damascus      | c_damascus;382 - Damascus | b_damascus      | 382 # Damascus  |
+| Sinai         | c_sinai;365 - Sinai       | b_mamlah        | 365 # Sinai     |
+| Dhofar        | c_dhofar;401 - Dhofar     | b_raysut        | 401 # Dhofar    |
+|               | c_dhofar;2342 - Wusta     |
+| Hamadan       | c_hamadan;414 - Hamadan   | b_ganjnameh     | 414 # Hamadan   |
 
 
-**Mayan:**
-[table]
-[tr]
-	[th]EU4 province[/th]
-	[th]EU4 Triggered modifier[/th]
-	[th]Google Sacred sites[/th]
-[/tr]
-[tr]
-	[td]846 # Yucatan[/td]
-	[td]The Conquest of Chichen Itza[/td]
-	[td]Chichén Itzá[/td]
-[/tr]
-[tr]
-	[td]842 # Peten[/td]
-	[td][/td]
-	[td]Tikal[/td]
-[/tr]
-[tr]
-	[td]843 # Belize[/td]
-	[td][/td]
-	[td]Caracol[/td]
-[/tr]
-[tr]
-	[td]2632 # Xicallanco[/td]
-	[td][/td]
-	[td]Palenque[/td]
-[/tr]
-[tr]
-	[td]2633 # Mani[/td]
-	[td][/td]
-	[td]Uxmal[/td]
-[/tr]
-[/table]
+~~xxxxxxxxxxxxxxx~~
+### CK2 Buddhist (Not used, only used as reference)
+| CK2 Holy Site   | CK2 conv. table              | CK2 temple info    | EU4 province     |
+| ---             | ---                          | ---                | ---              |
+| Bamiyan         | c_bamiyan;451 - Kabul        | b_shar_i_gholghola | 451 # Kabul      |
+|                 |                              |                    | 2225 # Bamyan    |
+| Vidisa          | c_vidisa;740 - Malwa         | b_sanchi           | 740 # Malwa      |
+| Varanasi        | c_varanasi;555 - Jaunpur     | b_sarnath          | 555 # Jaunpur    |
+|                 | (c_sasaram;2095 - Varanasi)  |                    | 2095 # Varanasi  |
+| Gaya            | c_gaya;558 - Bihar           | b_(bodh_)gaya      | 558 # Patna      |
+| Devagiri        | c_devagiri;545 - Marathwada  | b_ellora           | 545 # Marathwada |
+| Udabhanda (old) | c_udabhanda;2077 - Margalla  | b_oddiyana         | 2077 # Margalla  |
 
+~~xxxxxxxxxxxxxxxxxxxx~~
 
-**Nahuatl:**
-[table]
-[tr]
-	[th]EU4 province[/th]
-	[th]EU4 Triggered modifier[/th]
-	[th]Google Sacred sites[/th]
-[/tr]
-[tr]
-	[td]2644 # Cholula[/td]
-	[td]Conquest of Cholula[/td]
-	[td]Great Pyramid of Cholula[/td]
-[/tr]
-[tr]
-	[td]852 # Mexico[/td]
-	[td][/td]
-	[td]Tenochtitlan[/td]
-[/tr]
-[tr]
-	[td]854 # Sayultecas[/td]
-	[td][/td]
-	[td]Huachimontones[/td]
-[/tr]
-[tr]
-	[td]2626 # Tulucan[/td]
-	[td][/td]
-	[td]Calixtlahuaca[/td]
-[/tr]
-[tr]
-	[td]2647 # Cuetlaxtlan[/td]
-	[td][/td]
-	[td]Coatepec - The Sacred Mountain of the Aztecs[/td]
-[/tr]
-[/table]
+### Mahayana:
+| EU4 province    | EU4 Triggered modifier    |
+| ---             | ---                       |
+| 558 # Patna     | The Conquest of Bodh Gaya |
+| 2077 # Margalla |
+| 740 # Malwa     |
+| 1836 # Luoyang  | Conquest of Luoyang       |
+| 613 # Dong Kinh |
 
+### Theravada:
+| EU4 province    | EU4 Triggered modifier         |
+| ---             | ---                            |
+| 558 # Patna     | The Conquest of Bodh Gaya      |
+| 2077 # Margalla |
+| 740 # Malwa     |
+| 2099 # Kandy    | Conquest of the Lankan Temples |
+| 609 # Angkor    |
 
-**Inti:**
-[table]
-[tr]
-	[th]EU4 province[/th]
-	[th]EU4 Triggered modifier[/th]
-	[th]Google Sacred sites[/th]
-[/tr]
-[tr]
-	[td]809 # Lima[/td]
-	[td]Conquest of Pachacamac[/td]
-	[td]Sacred Site of Pachacamac[/td]
-[/tr]
-[tr]
-	[td]804 # Puno [/td]
-	[td][/td]
-	[td]Isla del Sol - Lake Titicaca[/td]
-[/tr]
-[tr]
-	[td]806 # Nazca[/td]
-	[td][/td]
-	[td]Nazca Lines[/td]
-[/tr]
-[tr]
-	[td]808 # Cuzco[/td]
-	[td][/td]
-	[td]Coricancha / Machu Picchu[/td]
-[/tr]
-[tr]
-	[td]812 # Chanchan[/td]
-	[td][/td]
-	[td]Chan Chan[/td]
-[/tr]
-[/table]
+### Vajrayana:
+| EU4 province    | EU4 Triggered modifier    |
+| ---             | ---                       |
+| 558 # Patna     | The Conquest of Bodh Gaya |
+| 2077 # Margalla |
+| 740 # Malwa     |
+| 677 # Lhasa     | Conquest of Lhasa         |
+| 2133 # Dege     |
 
+### Hindu:
+| CK2 Holy Site | CK2 conv. table              | CK2 temple info      | EU4 province       |
+| ---           | ---                          | ---                  | ---                |
+| Ujjayini      | c_ujjayini;526 - Mandu       | b_mahakaleshwar      | 740 # Malwa        |
+|               | c_ujjayini;2057 - Bhilsa     |
+|               | c_ujjayini;740 - Malwa       |
+| Dvaraka       | c_dvaraka;515 - Kathiawar    | b_dwarakadheesh      | 2052 # Navanagar   |
+|               | c_dvaraka;2052 - Navanagar   |
+| Mathura       | c_mathura;524 - Central Doab | b_krishnajanmabhoomi | 524 # Central Doab |
+| Ayodhya       | c_ayodhya;523 - Oudh         | b_ram_janmabhoomi    | 523 # Oudh         |
+|               | c_ayodhya;2094 - Bahreich    |
+| Varanasi      | c_varanasi;555 - Jaunpur     | b_varanasi           | 2095 # Varanasi    |
+|               | (c_sasaram;2095 - Varanasi)  |
 
-**Romuva:**
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Rügen[/td]
-	[td]c_rugen;47 - Vorpommern[/td]
-	[td]b_arkona[/td]
-	[td]47 # Stralsund[/td]
-[/tr]
-[tr]
-	[td]Chelmno[/td]
-	[td]c_chelminskie;1859 - Torun[/td]
-	[td]b_kulm[/td]
-	[td]1859 # Chelmno[/td]
-[/tr]
-[tr]
-	[td]Podlasie[/td]
-	[td]c_podlasie;269 - Podlasia[/td]
-	[td]b_sejny[/td]
-	[td]269 # Podlasia[/td]
-[/tr]
-[tr]
-	[td]Zemigalians[/td]
-	[td]c_zemigalians;38 - Riga
-c_zemigalians;1935 - Semigallia[/td]
-	[td]b_riga[/td]
-	[td]38 # Riga[/td]
-[/tr]
-[tr]
-	[td]Bryansk[/td]
-	[td]c_bryansk;4116 - Odayev
-c_bryansk;297 - Bryansk[/td]
-	[td]b_pochep[/td]
-	[td]4244 # Trubchevsk (Pochep)[/td]
-[/tr]
-[/table]
-
-
-**Slavic:**
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Novgorod[/td]
-	[td]c_novgorod;310 - Novgorod
-c_novgorod;4260 - Vyshny Volochyok[/td]
-	[td]b_tikhvin[/td]
-	[td]2749 # Tikhvin[/td]
-[/tr]
-[tr]
-	[td]Kiev[/td]
-	[td]c_kiev;280 - Kiev[/td]
-	[td]b_yuriev[/td]
-	[td]280 # Kiev[/td]
-[/tr]
-[tr]
-	[td]Plock[/td]
-	[td]c_plock;256 - Plock
-c_plock;1938 - Wizna[/td]
-	[td]b_pruszkow[/td]
-	[td]256 # Plock[/td]
-[/tr]
-[tr]
-	[td]Birlad[/td]
-	[td]c_birlad;268 - Bessarabia[/td]
-	[td]b_husi[/td]
-	[td]268 # Moldavia[/td]
-[/tr]
-[tr]
-	[td]Rügen[/td]
-	[td]c_rugen;47 - Vorpommern[/td]
-	[td]b_arkona[/td]
-	[td]47 # Stralsund[/td]
-[/tr]
-[/table]
-
-
-**Suomenusko:**
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Perm[/td]
-	[td]c_perm;305 - Perm
-c_perm;1962 - Kudymkar
-c_perm;1972 - Udmurtia
-c_perm;4266 - Izhkar[/td]
-	[td]b_perm[/td]
-	[td]305 # Perm[/td]
-[/tr]
-[tr]
-	[td]Ryazan[/td]
-	[td]c_ryazan;301 - Ryazan[/td]
-	[td]b_solotcha[/td]
-	[td]301 # Ryazan[/td]
-[/tr]
-[tr]
-	[td]Novgorod[/td]
-	[td]c_novgorod;310 - Novgorod
-c_novgorod;4260 - Vyshny Volochyok[/td]
-	[td]b_tikhvin[/td]
-	[td]2749 # Tikhvin[/td]
-[/tr]
-[tr]
-	[td]Saaremaa[/td]
-	[td]c_osel;35 - Ösel[/td]
-	[td]b_hiiumaa[/td]
-	[td]35 # Ösel[/td]
-[/tr]
-[tr]
-	[td]Käkisalmi[/td]
-	[td]c_kexholm;30 - Viborg
-c_kexholm;32 - Kexholm
-c_kexholm;4124 - Karelia[/td]
-	[td]b_raivola[/td]
-	[td]30 # Viborg[/td]
-[/tr]
-[/table]
-
-
-**Norse:**
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Zeeland[/td]
-	[td]c_zeeland;96 - Zeeland
-c_zeeland;4383 - Haag[/td]
-	[td]b_tholen[/td]
-	[td]96 # Zeeland[/td]
-[/tr]
-[tr]
-	[td]Braunschweig[/td]
-	[td]c_braunschweig;57 - Hannover
-c_braunschweig;2971 - Hoya
-c_braunschweig;2972 - Paderborn[/td]
-	[td]b_paderborn[/td]
-	[td]2972 # Paderborn[/td]
-[/tr]
-[tr]
-	[td]Uppland[/td]
-	[td]c_uppland;1 - Uppland[/td]
-	[td]b_uppsala[/td]
-	[td]1 # Uppland[/td]
-[/tr]
-[tr]
-	[td]Sjaelland[/td]
-	[td]c_sjaelland;12 - Sjaelland
-c_sjaelland;1983 - Lolland[/td]
-	[td]b_lejre[/td]
-	[td]12 # Sjaelland[/td]
-[/tr]
-[tr]
-	[td]Naumadal[/td]
-	[td]c_naumadal;20 - Trondelag[/td]
-	[td]b_maere[/td]
-	[td]20 # Trondelag[/td]
-[/tr]
-[/table]
-
-
-**Tengri:**
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Itil[/td]
-	[td]c_itil;464 - Astrakhan[/td]
-	[td]b_saqsin[/td]
-	[td]464 # Astrakhan[/td]
-[/tr]
-[tr]
-	[td]Tobol[/td]
-	[td]c_tobol;1076 - Kurgan
-c_tobol;2441 - Iglino[/td]
-	[td]b_isilkul[/td]
-	[td]1076 # Kurgan[/td]
-[/tr]
-[tr]
-	[td]Crimea[/td]
-	[td]c_crimea;284 - Crimea[/td]
-	[td]b_aqmescit[/td]
-	[td]284 # Crimea[/td]
-[/tr]
-[tr]
-	[td]Syr Darya[/td]
-	[td]c_syr_darya;2352 - Alty-Kuduk
-c_syr_darya;2358 - Altyn[/td]
-	[td]b_syganak[/td]
-	[td]1970 # Syghnak[/td]
-[/tr]
-[tr]
-	[td]Otuken[/td]
-	[td]c_otuken;716 - Tannu Uriankhai[/td]
-	[td]None[/td]
-	[td]716 # Tannu Uriankhai[/td]
-[/tr]
-[/table]
-
-
-**Fetishist:**
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Timbuktu[/td]
-	[td]c_timbuktu;1132 - Timbuktu[/td]
-	[td]b_salam[/td]
-	[td]1132 # Timbuktu[/td]
-[/tr]
-[tr]
-	[td]Mali[/td]
-	[td]c_mali;1124 - Wasuju
-c_mali;2249 - Sibiridugu
-c_mali;1122 - Bagoe
-c_mali;2250 - Bendugu
-c_mali;2253 - Gwiriko[/td]
-	[td]b_bamako[/td]
-	[td]2249 # Sibiridugu[/td]
-[/tr]
-[tr]
-	[td]Marrakech[/td]
-	[td]c_marrakech;344 - Marrakech
-c_marrakech;2467 - Meknes
-c_marrakech;2468 - Tadla[/td]
-	[td]b_sidirahhal[/td]
-	[td]344 # Marrakech[/td]
-[/tr]
-[tr]
-	[td]Atlas Plateau[/td]
-	[td]c_atlas_mnt;2463 - Kasadir
-c_atlas_mnt;2462 - Ouarsenis[/td]
-	[td]b_bordj[/td]
-	[td]2463 # Maaskar[/td]
-[/tr]
-[tr]
-	[td]Medjerda[/td]
-	[td]c_medjerda;2454 - Kef[/td]
-	[td]b_siliana[/td]
-	[td]2454 # Kairouan (El Kef)[/td]
-[/tr]
-[/table]
-
-
-**Catholic:**
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Rome[/td]
-	[td]c_roma;118 - Roma[/td]
-	[td]b_roma[/td]
-	[td]118 # Roma[/td]
-[/tr]
-[tr]
-	[td]Santiago[/td]
-	[td]c_santiago;206 - Galicia[/td]
-	[td]b_santiago[/td]
-	[td]206 # Galicia[/td]
-[/tr]
-[tr]
-	[td]Cologne[/td]
-	[td]c_koln;85 - Koln
-c_koln;84 - Berg[/td]
-	[td]b_koln[/td]
-	[td]85 # Köln[/td]
-[/tr]
-[tr]
-	[td]Jerusalem[/td]
-	[td]c_jerusalem;379 - Judea[/td]
-	[td]b_jerusalem[/td]
-	[td]379 # Jerusalem[/td]
-[/tr]
-[tr]
-	[td]Kent[/td]
-	[td]c_kent;235 - Kent[/td]
-	[td]b_canterbury[/td]
-	[td]235 # Kent[/td]
-[/tr]
-[/table]
-
-
-**Orthodox:**
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Constantinople[/td]
-	[td]c_byzantion;151 - Thrace[/td]
-	[td]b_hagiasophia[/td]
-	[td]151 # Constantinople[/td]
-[/tr]
-[tr]
-	[td]Jerusalem[/td]
-	[td]c_jerusalem;379 - Judea[/td]
-	[td]b_jerusalem[/td]
-	[td]379 # Jerusalem[/td]
-[/tr]
-[tr]
-	[td]Antioch[/td]
-	[td]c_antiocheia;2313 - Antioch[/td]
-	[td]b_antiocheia[/td]
-	[td]2313 # Antioch[/td]
-[/tr]
-[tr]
-	[td]Ephesos[/td]
-	[td]c_ephesos;318 - Sugla[/td]
-	[td]b_lebedos[/td]
-	[td]318 # Sugla[/td]
-[/tr]
-[tr]
-	[td]Chalkidike[/td]
-	[td]c_chalkidike;148 - Thessaloniki[/td]
-	[td]b_mntathos[/td]
-	[td]148 # Thessaloniki[/td]
-[/tr]
-[/table]
-
-
-**Monophysite:** (CK2's Miaphysite)
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Alexandria[/td]
-	[td]c_alexandria;358 - Alexandria
-c_alexandria;2325 - Tarrana[/td]
-	[td]b_alexandria[/td]
-	[td]358 # Alexandria[/td]
-[/tr]
-[tr]
-	[td]Aksum[/td]
-	[td]c_aksum;1227 - Tigre[/td]
-	[td]b_aksum[/td]
-	[td]1227 # Tigre (Aksum)[/td]
-[/tr]
-[tr]
-	[td]Antioch[/td]
-	[td]c_antiocheia;2313 - Antioch[/td]
-	[td]b_antiocheia[/td]
-	[td]2313 # Antioch[/td]
-[/tr]
-[tr]
-	[td]Jerusalem[/td]
-	[td]c_jerusalem;379 - Judea[/td]
-	[td]b_jerusalem[/td]
-	[td]379 # Jerusalem[/td]
-[/tr]
-[tr]
-	[td]Dwin[/td]
-	[td]c_dwin;4304 - Khoy
-c_napata;1228 - Dongola
-c_napata;2322 - Wadi Halfa[/td]
-	[td]b_etchmiadzin
-b_ghazali[/td]
-	[td]2322 # Wadi Halfa[/td]
-[/tr]
-[/table]
-
-
-**Coptic:**
-[table]
-[tr]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]358 # Alexandria[/td]
-[/tr]
-[tr]
-	[td]419 # Yerevan[/td]
-[/tr]
-[tr]
-	[td]1227 # Tigre[/td]
-[/tr]
-[tr]
-	[td]1234 # Qasr Ibrim[/td]
-[/tr]
-[tr]
-	[td]2313 # Antioch[/td]
-[/tr]
-[/table]
-
-
-**Nestorian:**
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Edessa[/td]
-	[td]c_edessa;2308 - Urfa[/td]
-	[td]b_bile[/td]
-	[td]2308 # Urfa[/td]
-[/tr]
-[tr]
-	[td]Baghdad[/td]
-	[td]c_baghdad;410 - Baghdad
-c_baghdad;4291 - Qazaniya[/td]
-	[td]b_bagdad[/td]
-	[td]410 # Baghdad[/td]
-[/tr]
-[tr]
-	[td]Merv
-(Rayy)[/td]
-	[td]c_merv;445 - Merv
-c_rayy;428 - Tehran
-c_rayy;2216;2216 - Semnan[/td]
-	[td]b_tagtabazar
-b_roudehen[/td]
-	[td]428 # Rey[/td]
-[/tr]
-[tr]
-	[td]Jerusalem[/td]
-	[td]c_jerusalem;379 - Judea[/td]
-	[td]b_jerusalem[/td]
-	[td]379 # Jerusalem[/td]
-[/tr]
-[tr]
-	[td]Mahoyadapuram[/td]
-	[td]c_mahoyadapuram;534 - Malabar
-c_mahoyadapuram;535 - Kochin[/td]
-	[td]b_kaladi[/td]
-	[td]535 # Kochin[/td]
-[/tr]
-[/table]
-
-
-**Sunni:**
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Mecca[/td]
-	[td]c_mecca;385 - Mecca[/td]
-	[td]b_mecca[/td]
-	[td]385 # Mecca[/td]
-[/tr]
-[tr]
-	[td]Medina[/td]
-	[td]c_medina;384 - Medina[/td]
-	[td]b_medina[/td]
-	[td]384 # Medina[/td]
-[/tr]
-[tr]
-	[td]Jerusalem[/td]
-	[td]c_jerusalem;379 - Judea[/td]
-	[td]b_jerusalem[/td]
-	[td]379 # Jerusalem[/td]
-[/tr]
-[tr]
-	[td]Baghdad[/td]
-	[td]c_baghdad;410 - Baghdad
-c_baghdad;4291 - Qazaniya[/td]
-	[td]b_bagdad[/td]
-	[td]410 # Baghdad[/td]
-[/tr]
-[tr]
-	[td]Cordoba[/td]
-	[td]c_cordoba;225 - Cordoba[/td]
-	[td]b_cordoba[/td]
-	[td]225 # Cordoba[/td]
-[/tr]
-[/table]
-
-
-**Shia:**
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Mecca[/td]
-	[td]c_mecca;385 - Mecca[/td]
-	[td]b_mecca[/td]
-	[td]385 # Mecca[/td]
-[/tr]
-[tr]
-	[td]Medina[/td]
-	[td]c_medina;384 - Medina[/td]
-	[td]b_medina[/td]
-	[td]384 # Medina[/td]
-[/tr]
-[tr]
-	[td]Jerusalem[/td]
-	[td]c_jerusalem;379 - Judea[/td]
-	[td]b_jerusalem[/td]
-	[td]379 # Jerusalem[/td]
-[/tr]
-[tr]
-	[td]Al Nadjaf[/td]
-	[td]c_al_nadjaf;2311 - Samawat[/td]
-	[td]b_nadjaf[/td]
-	[td]2311 # Samawah[/td]
-[/tr]
-[tr]
-	[td]Damascus[/td]
-	[td]c_damascus;382 - Damascus[/td]
-	[td]b_damascus[/td]
-	[td]382 # Damascus[/td]
-[/tr]
-[/table]
-
-
-**Ibadi:**
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Mecca[/td]
-	[td]c_mecca;385 - Mecca[/td]
-	[td]b_mecca[/td]
-	[td]385 # Mecca[/td]
-[/tr]
-[tr]
-	[td]Medina[/td]
-	[td]c_medina;384 - Medina[/td]
-	[td]b_medina[/td]
-	[td]384 # Medina[/td]
-[/tr]
-[tr]
-	[td]Jerusalem[/td]
-	[td]c_jerusalem;379 - Judea[/td]
-	[td]b_jerusalem[/td]
-	[td]379 # Jerusalem[/td]
-[/tr]
-[tr]
-	[td]Atlas Plateau[/td]
-	[td]c_atlas_mnt;2463 - Kasadir
-c_atlas_mnt;2462 - Ouarsenis[/td]
-	[td]b_bordj[/td]
-	[td]2463 # Maaskar[/td]
-[/tr]
-[tr]
-	[td]Suhár
-(Hajar)[/td]
-	[td]c_hajar;399 - Suhar
-c_hajar;4285 - Baraimi
-(c_hajar;403 - Nizwa)
-c_duqm;403 - Nizwa[/td]
-	[td]b_ibri
-b_nizwa[/td]
-	[td]403 # Nizwa[/td]
-[/tr]
-[/table]
-
-
-**Jewish:**
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Jerusalem[/td]
-	[td]c_jerusalem;379 - Judea[/td]
-	[td]b_jerusalem[/td]
-	[td]379 # Jerusalem[/td]
-[/tr]
-[tr]
-	[td]Damascus[/td]
-	[td]c_damascus;382 - Damascus[/td]
-	[td]b_damascus[/td]
-	[td]382 # Damascus[/td]
-[/tr]
-[tr]
-	[td]Sinai[/td]
-	[td]c_sinai;365 - Sinai[/td]
-	[td]b_mamlah[/td]
-	[td]365 # Sinai[/td]
-[/tr]
-[tr]
-	[td]Dhofar[/td]
-	[td]c_dhofar;401 - Dhofar
-c_dhofar;2342 - Wusta[/td]
-	[td]b_raysut[/td]
-	[td]401 # Dhofar[/td]
-[/tr]
-[tr]
-	[td]Hamadan[/td]
-	[td]c_hamadan;414 - Hamadan[/td]
-	[td]b_ganjnameh[/td]
-	[td]414 # Hamadan[/td]
-[/tr]
-[/table]
-
-
-[strike]***************[/strike]
-***CK2 Buddhist*** (Not used, only used as reference)
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Bamiyan[/td]
-	[td]c_bamiyan;451 - Kabul[/td]
-	[td]b_shar_i_gholghola[/td]
-	[td]451 # Kabul
-(2225 # Bamyan)[/td]
-[/tr]
-[tr]
-	[td]Vidisa[/td]
-	[td]c_vidisa;740 - Malwa[/td]
-	[td]b_sanchi[/td]
-	[td]740 # Malwa[/td]
-[/tr]
-[tr]
-	[td]Varanasi[/td]
-	[td]c_varanasi;555 - Jaunpur
-(c_sasaram;2095 - Varanasi)[/td]
-	[td]b_sarnath[/td]
-	[td]555 # Jaunpur
-2095 # Varanasi[/td]
-[/tr]
-[tr]
-	[td]Gaya[/td]
-	[td]c_gaya;558 - Bihar[/td]
-	[td]b_(bodh_)gaya[/td]
-	[td]558 # Patna (Bihar)[/td]
-[/tr]
-[tr]
-	[td]Devagiri[/td]
-	[td]c_devagiri;545 - Marathwada[/td]
-	[td]b_ellora[/td]
-	[td]545 # Marathwada[/td]
-[/tr]
-[tr]
-	[td](Udabhanda)[/td]
-	[td](c_udabhanda;2077 - Margalla)[/td]
-	[td](b_oddiyana)[/td]
-	[td](2077 # Margalla)[/td]
-[/tr]
-[/table]
-[strike]***************[/strike]
-
-
-**Mahayana:**
-[table]
-[tr]
-	[th]EU4 province[/th]
-	[th]EU4 Triggered modifier[/th]
-[/tr]
-[tr]
-	[td]558 # Patna[/td]
-	[td]The Conquest of Bodh Gaya[/td]
-[/tr]
-[tr]
-	[td]2077 # Margalla[/td]
-	[td][/td]
-[/tr]
-[tr]
-	[td]740 # Malwa[/td]
-	[td][/td]
-[/tr]
-[tr]
-	[td]1836 # Luoyang[/td]
-	[td]Conquest of Luoyang[/td]
-[/tr]
-[tr]
-	[td]613 # Dong Kinh[/td]
-	[td][/td]
-[/tr]
-[/table]
-
-
-**Theravada:**
-[table]
-[tr]
-	[th]EU4 province[/th]
-	[th]EU4 Triggered modifier[/th]
-[/tr]
-[tr]
-	[td]558 # Patna[/td]
-	[td]The Conquest of Bodh Gaya[/td]
-[/tr]
-[tr]
-	[td]2077 # Margalla[/td]
-	[td][/td]
-[/tr]
-[tr]
-	[td]740 # Malwa[/td]
-	[td][/td]
-[/tr]
-[tr]
-	[td]2099 # Kandy[/td]
-	[td]Conquest of the Lankan Temples[/td]
-[/tr]
-[tr]
-	[td]609 # Angkor[/td]
-	[td][/td]
-[/tr]
-[/table]
-
-
-**Vajrayana:**
-[table]
-[tr]
-	[th]EU4 province[/th]
-	[th]EU4 Triggered modifier[/th]
-[/tr]
-[tr]
-	[td]558 # Patna[/td]
-	[td]The Conquest of Bodh Gaya[/td]
-[/tr]
-[tr]
-	[td]2077 # Margalla[/td]
-	[td][/td]
-[/tr]
-[tr]
-	[td]740 # Malwa[/td]
-	[td][/td]
-[/tr]
-[tr]
-	[td]677 # Lhasa[/td]
-	[td]Conquest of Lhasa[/td]
-[/tr]
-[tr]
-	[td]2133 # Dege[/td]
-	[td][/td]
-[/tr]
-[/table]
-
-
-**Hindu:**
-[table]
-[tr]
-	[th]CK2 Holy Site[/th]
-	[th]CK2 conv. table[/th]
-	[th]CK2 temple info[/th]
-	[th]EU4 province[/th]
-[/tr]
-[tr]
-	[td]Ujjayini[/td]
-	[td]c_ujjayini;526 - Mandu
-c_ujjayini;2057 - Bhilsa
-c_ujjayini;740 - Malwa[/td]
-	[td]b_mahakaleshwar[/td]
-	[td]740 # Malwa[/td]
-[/tr]
-[tr]
-	[td]Dvaraka[/td]
-	[td]c_dvaraka;515 - Kathiawar
-c_dvaraka;2052 - Navanagar[/td]
-	[td]b_dwarakadheesh[/td]
-	[td]2052 # Navanagar[/td]
-[/tr]
-[tr]
-	[td]Mathura[/td]
-	[td]c_mathura;524 - Central Doab[/td]
-	[td]b_krishnajanmabhoomi[/td]
-	[td]524 # Central Doab[/td]
-[/tr]
-[tr]
-	[td]Ayodhya[/td]
-	[td]c_ayodhya;523 - Oudh
-c_ayodhya;2094 - Bahreich[/td]
-	[td]b_ram_janmabhoomi[/td]
-	[td]523 # Oudh[/td]
-[/tr]
-[tr]
-	[td]Varanasi[/td]
-	[td]c_varanasi;555 - Jaunpur
-(c_sasaram;2095 - Varanasi)[/td]
-	[td]b_varanasi[/td]
-	[td]2095 # Varanasi[/td]
-[/tr]
-[/table]
-
-
-**Sikh:**
+### Sikh:
 [table]
 [tr]
 	[th]EU4 province[/th]
