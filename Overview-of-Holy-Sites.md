@@ -1,4 +1,3 @@
-# PAGE IS BEING UPDATED (WIP)
 I used the *CK2 Wiki* and then the *CK2 province conversion table*, which comes with the EU4 converter for CK2. I also looked in the *CK2 province files* to look up temple info and they also lists several holy sites. With that I make a decision on what *EU4 province* should be a holy site. 
 
 ## List of holy sites:
